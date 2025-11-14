@@ -65,3 +65,22 @@ body {
 * {
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+/* Darker, fully opaque placeholders for inputs and textareas */
+input::placeholder,
+textarea::placeholder {
+  color: #333333; /* darker gray */
+  opacity: 1;     /* ensure full visibility */
+}
+
+/* Vendor prefixes for wider browser support */
+input::-webkit-input-placeholder,
+textarea::-webkit-input-placeholder {
+  color: #333333;
+  opacity: 1;
+}
+input:-ms-input-placeholder,
+textarea:-ms-input-placeholder {
+  color: #333333;
+  opacity: 1;
+}
